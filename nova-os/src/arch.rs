@@ -20,6 +20,18 @@ pub fn inb(port: u16) -> u8 {
 }
 
 #[inline]
+pub fn outl(port: u16, value: u32) {
+    unsafe { asm!("out dx, eax", in("dx") port, in("eax") value, options(nomem, nostack, preserves_flags)) }
+}
+
+#[inline]
+pub fn inl(port: u16) -> u32 {
+    let v: u32;
+    unsafe { asm!("in eax, dx", out("eax") v, in("dx") port, options(nomem, nostack, preserves_flags)) }
+    v
+}
+
+#[inline]
 pub fn io_wait() {
     outb(0x80, 0);
 }

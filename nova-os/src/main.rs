@@ -17,6 +17,7 @@ mod gfx;
 mod input;
 mod rtc;
 mod serial;
+mod sysinfo;
 mod util;
 mod wallpaper;
 

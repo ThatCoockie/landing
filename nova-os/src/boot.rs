@@ -50,6 +50,35 @@ static mut STACK_SIZE_REQUEST: StackSizeRequest = StackSizeRequest {
     stack_size: 256 * 1024,
 };
 
+#[repr(C)]
+struct MemmapRequest {
+    id: [u64; 4],
+    revision: u64,
+    response: *const MemmapResponse,
+}
+
+#[repr(C)]
+struct MemmapResponse {
+    revision: u64,
+    count: u64,
+    entries: *const *const MemmapEntry,
+}
+
+#[repr(C)]
+struct MemmapEntry {
+    base: u64,
+    length: u64,
+    kind: u64,
+}
+
+#[used]
+#[link_section = ".limine_requests"]
+static mut MEMMAP_REQUEST: MemmapRequest = MemmapRequest {
+    id: [COMMON[0], COMMON[1], 0x67cf3d9d378a806f, 0xe304acdfc50c3c62],
+    revision: 0,
+    response: null(),
+};
+
 #[used]
 #[link_section = ".limine_requests_end"]
 static REQUESTS_END: [u64; 2] = [0xadc0e0531bb10d03, 0x9572709f31764c62];
@@ -115,5 +144,25 @@ pub fn framebuffer() -> Option<Framebuffer> {
             green_shift: fb.green_mask_shift,
             blue_shift: fb.blue_mask_shift,
         })
+    }
+}
+
+/// Summe des Arbeitsspeichers, den NovaOS nutzen kann (frei, vom Bootloader
+/// belegt, ACPI-Tabellen, Kernel selbst) - in Bytes.
+pub fn usable_memory() -> u64 {
+    unsafe {
+        let resp = addr_of!(MEMMAP_REQUEST.response).read_volatile();
+        if resp.is_null() {
+            return 0;
+        }
+        let mut total = 0;
+        for i in 0..(*resp).count as usize {
+            let e = &**(*resp).entries.add(i);
+            // 0 = frei, 2 = ACPI (freigebbar), 5 = Bootloader (freigebbar), 6 = Kernel
+            if matches!(e.kind, 0 | 2 | 5 | 6) {
+                total += e.length;
+            }
+        }
+        total
     }
 }
