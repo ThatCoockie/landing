@@ -1,0 +1,85 @@
+# That Coockie – Tagebuch
+
+Hier halte ich fest, was wir gemacht und entschieden haben und was als Nächstes ansteht.
+Neueste Einträge stehen unten.
+
+---
+
+## Steckbrief
+
+- **Künstlername:** That Coockie (bei Spotify/iMusician **ohne** „Music“, sonst entsteht ein zweites Profil)
+- **TikTok:** @thatcoockie
+- **E-Mail (Musik/Presse):** thatcoockie@gmail.com
+- **Vertrieb:** iMusician
+- **Genre:** Deutschrap · Emo-Rap · Pop-Rap
+- **Arbeitsweise:** eigene Texte aus dem eigenen Leben, eigene Stimme als Vorlage, Musik mit Suno
+- **Bio:** „Ich schreib über das, was mich fast zerbrochen hat. Meine Texte. Meine Stimme. Produziert mit KI.“
+- **Profilbild:** `Profilbild_That_Coockie_2000x2000.jpg` (TC-Logo in der Sonnenfinsternis)
+
+## Feste Regeln
+
+- **Keine Details** zu Ex, Anzeige oder Tochter in Posts, Bios oder Pitches.
+- **Keine Marken im Bild:** kein GTA-/Rockstar-Material, kein Audi-Logo. Im Songtext ist der Name okay.
+- **KI-Kennzeichnung:** auf TikTok und YouTube immer einschalten, bei iMusician ehrlich angeben.
+- Ein **bezahltes Suno-Abo** ist nötig für kommerzielle Nutzung.
+- Dateien **direkt im Chat schicken**, nicht nur auf GitHub ablegen.
+- Vor größeren Änderungen **erst fragen**, wenn du das sagst.
+
+---
+
+## Einträge
+
+### 09.11.2026 – Start
+- Ausgangslage: kaum Reichweite mit KI-Musik.
+- Strategie: Songwriter mit echten Geschichten statt „KI-Typ“, Formate ohne Gesicht, ein Song und viele Videos.
+
+### 09.–16.11. – „Innere Sonne“, Runde 1
+- 5 TikTok-Videos zu „Innere Sonne“ mit deiner Hook-Version (Einstiege: alles genommen, Maske, innerlich frieren, POV, Kein Studio).
+- Wasserzeichen „THAT COOCKIE“ + Plattform-Symbole.
+- **Ergebnis:** TikTok 183–253 Aufrufe pro Video. Insta: am besten POV (199). YouTube: am besten „Kein Studio“ (224).
+- **Erkenntnis:** Ehrliche Videos und POV laufen am besten.
+
+### 16.11. – Runde 2, Release-Plan, Cover
+- 5 neue Videos (06–10) im Gewinner-Stil.
+- Release „Innere Sonne“ auf **Fr 04.12.** festgelegt.
+- Cover „Innere Sonne“ (Sonnenfinsternis), Countdown-Videos C1–C5.
+- iMusician-Regeln zu KI geprüft: Erlaubt ist KI als Werkzeug, keine Massen-Uploads.
+- iMusician Artist Page: Bio, Links, Presse-PDF (`Pressetext_That_Coockie.pdf`), Profilbild (TC-Logo).
+
+### 17.11. – „Ich bin genau wie du“ (Oma)
+- Familien-Video „Für Oma“ mit deiner Nachricht an die Familie.
+
+### 18.11. – „Wir Zwei“
+- Cover (Stadt bei Nacht, Palmen, ohne GTA-Material), YouTube-Lyric-Video, Thumbnail, Werbe-Videos.
+- YouTube-Release am 18.11. um 12:00.
+
+### 25.11. – Neustart nach GTA-6-Pause
+- Kopiervorlagen + ZIP für 25.11.–04.12.
+
+### 28.11. – Album „Schubladen“ (2. Album, Release **Sa 19.12.**)
+- Album-Cover (fotorealistisch, Aktenschrank mit 6 Schubladen: Trauer, Wut, Liebe, Nostalgie, Kälte, Hoffnung).
+- Werbe-Videos: Fröhliche Weihnachten 2.0, Asphalt und Rauch, Rosa Brille, Ich bin genau wie du …, jeweils in einer Version mit „19.12.“ und einer mit „jetzt überall“.
+- 4 Album-Countdowns, bei denen die Schubladen zum Text leuchten.
+- Wir Zwei als Album-Version.
+- TikTok-Hintergründe.
+- Plan + ZIP für 05.–24.12.
+- SpriteCook-Credits: 46 übrig (Stand 28.11.)
+
+### 29.11. – Spotify-Pitch „Innere Sonne“
+- Pitch abgeschickt: Genres Deutschrap, Emo Rap, Pop Rap · Stil Ballade · Kultur „Nichts davon“ · Stimmung Traurig · Instrumente Klavier, Synthesizer, Drumkit · Sprache Deutsch.
+- Pitch-Text ohne KI-Erwähnung (deine Entscheidung).
+- Canvas (Sonnenfinsternis mit funkelnden Sternen) veröffentlicht.
+
+### 13.12. – Profilbild erneut geschickt, Tagebuch angelegt
+
+---
+
+## Offen / Nächste Schritte
+
+- [ ] **Album-Pitch bei Spotify** (Deadline war 12.12.): Wurde er abgeschickt?
+- [ ] Ist **„Schubladen“ bei iMusician** hochgeladen (Release 19.12.)?
+- [ ] Album-Titel klären: „Wir Zwei“ oder „Los Santos bei Nacht“?
+- [ ] **Fr 18.12.:** Countdown „Morgen“ · **Sa 19.12. 09:30:** Album-Release-Video + Bio ändern
+- [ ] Apple Music for Artists einrichten, bei iMusician nach Pitching für Apple/Amazon/Deezer fragen
+- [ ] Zahlen von „Innere Sonne“ (Release 04.12.) auswerten → nächste Runde planen
+- [ ] Optional: Canvas für das Album
