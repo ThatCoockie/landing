@@ -72,6 +72,11 @@ Neueste Einträge stehen unten.
 
 ### 13.12. – Profilbild erneut geschickt, Tagebuch angelegt
 
+### 24.12. – Werbeplan komplett durch
+- Alle geplanten Posts bis Heiligabend sind veröffentlicht.
+- Stand laut dir: Es sind kaum neue Leute dazugekommen.
+- Nächster Schritt: Zahlen auswerten, neue Formate für Januar (siehe Offen).
+
 ---
 
 ## Offen / Nächste Schritte
@@ -83,3 +88,5 @@ Neueste Einträge stehen unten.
 - [ ] Apple Music for Artists einrichten, bei iMusician nach Pitching für Apple/Amazon/Deezer fragen
 - [ ] Zahlen von „Innere Sonne“ (Release 04.12.) auswerten → nächste Runde planen
 - [ ] Optional: Canvas für das Album
+- [ ] Zahlen-Screenshots (TikTok, Insta, YouTube, Spotify for Artists) für Dezember schicken
+- [ ] Januar-Plan mit neuen Formaten (Schublade für Schublade, Silvester, Antwort-Videos, Kooperationen)
