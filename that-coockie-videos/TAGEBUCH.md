@@ -76,6 +76,11 @@ Neueste Einträge stehen unten.
 - Alle geplanten Posts bis Heiligabend sind veröffentlicht.
 - Stand laut dir: Es sind kaum neue Leute dazugekommen.
 - Nächster Schritt: Zahlen auswerten, neue Formate für Januar (siehe Offen).
+- Diagnose: Gleiche Videos wurden zu oft wiederholt, YouTube-Titel sind nicht suchbar, zu viel „Song ist da“-Werbung.
+- iMusician hat wegen der Feiertage noch nicht geantwortet. Offizieller Künstlerkanal (YouTube) wird über iMusician beantragt.
+- **Neuer Rhythmus:** neues Video jeden 2. Tag, keine Wiederholungen. Dazwischen Kommentare beantworten, bei anderen Künstlern ehrlich kommentieren (5–10/Tag), Insta-Story.
+- Zusammenarbeit: zuerst mit anderen KI-Musikern und Edit-Creatorn, immer offen sagen, dass mit KI produziert wird.
+- **Idee „Einbahnstraße“:** echtes Musikvideo aus deinen eigenen Handy-Clips, die ich im Takt schneide. Du filmst bis 31.12.
 
 ---
 
