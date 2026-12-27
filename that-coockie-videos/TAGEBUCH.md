@@ -82,6 +82,13 @@ Neueste Einträge stehen unten.
 - Zusammenarbeit: zuerst mit anderen KI-Musikern und Edit-Creatorn, immer offen sagen, dass mit KI produziert wird.
 - **Idee „Einbahnstraße“:** echtes Musikvideo aus deinen eigenen Handy-Clips, die ich im Takt schneide. Du filmst bis 31.12.
 
+
+### 27.12. – Party-Songs & Higgsfield
+- 5 neue Party-Songs geplant, für YouTube mit echten Videoszenen (ohne Menschen).
+- Higgsfield (KI-Video) eingerichtet: CLI + Skills installiert, Login als giratina2000@live.de, privater Workspace.
+- Kosten pro 5-Sek-Clip: Grok Video 1.5 Lite ~5, Kling 3.0 Turbo ~7,5, Veo 3.1 Lite ~12 Credits. Gratis-Tarif: 10 Credits → du holst ein Abo.
+- SpriteCook: 70 Credits (Level 3).
+
 ---
 
 ## Offen / Nächste Schritte
