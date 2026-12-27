@@ -97,6 +97,12 @@ Neueste Einträge stehen unten.
 - Test „3D-Tiefeneffekt“ aus eigenen Bildern (0 Credits) gemacht.
 - Du hast das Higgsfield-Abo gekündigt; Ziel jetzt: so günstig wie möglich.
 
+
+### 27.12. (abends) – 5 Party-Videos fertig (ohne KI-Bilder, 0 €)
+- Auf deinen Wunsch: keine KI-Bilder/Clips, alles in Python gezeichnet, Lyrics synchron, Effekte im Takt.
+- Fertig (1080p, ganze Songs): Links, rechts, links (3:42) · Überschall (3:16) · Volltreffer (4:17) · Dünne Luft (4:14) · 27 (4:02).
+- Higgsfield: keine weiteren Ausgaben; Rest-Credits 246,88.
+
 ---
 
 ## Offen / Nächste Schritte
