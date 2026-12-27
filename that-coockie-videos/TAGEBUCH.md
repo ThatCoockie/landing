@@ -89,6 +89,14 @@ Neueste Einträge stehen unten.
 - Kosten pro 5-Sek-Clip: Grok Video 1.5 Lite ~5, Kling 3.0 Turbo ~7,5, Veo 3.1 Lite ~12 Credits. Gratis-Tarif: 10 Credits → du holst ein Abo.
 - SpriteCook: 70 Credits (Level 3).
 
+
+### 27.12. (später) – Party-Videos: Kosten-Problem
+- Bilder: Nano Banana 3 (0,5 Credits) beste Wahl, Seedream 5.0 Lite 1 Credit, Soul 2.0 0,12 (zeigt aber Schriftfehler). Gratis-Angebote der App gelten NICHT über die CLI.
+- Video: Kling 3.0 Omni ohne Ton = 5 Credits / 5 Sek. Faustregel: KI-Video ≈ 1 Credit pro Sekunde → ganze Songs zu teuer.
+- Erstellt für „Links, rechts, links“: 12 Szenen-Bilder (NB3) + 3 Clips (Zahlenrad, Bank, Uhr). Credits: 249,88.
+- Test „3D-Tiefeneffekt“ aus eigenen Bildern (0 Credits) gemacht.
+- Du hast das Higgsfield-Abo gekündigt; Ziel jetzt: so günstig wie möglich.
+
 ---
 
 ## Offen / Nächste Schritte
